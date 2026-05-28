@@ -1,0 +1,24 @@
+__pycache__/
+build/
+*.egg-info/
+*.so
+*.mp4
+
+tmp*
+trial*/
+
+data
+data_utils/face_tracking/3DMM/*
+data_utils/face_parsing/79999_iter.pth
+
+pretrained
+*.mp4
+.DS_Store
+workspace/log_ngp.txt
+.idea
+models/
+*.log
+dist
+
+# 排除超过 10MB 的模型权重文件，避免提交到 GitHub
+avatars/wav2lip/face_detection/detection/sfd/s3fd.pth
